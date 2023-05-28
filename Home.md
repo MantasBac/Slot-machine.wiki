@@ -1,13 +1,12 @@
 
-![image](https://github.com/MantasBac/Slot-machine/assets/127626328/91905af9-ac31-46d0-90ca-35ae5467fbac)
+![Monte-Karlas](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyDVkNT7yrmUKIS0leP4LA_hfmtDYBOweFPQ&usqp=CAU)
 
 
 Welcome to the Slot-machine wiki!
 
 
-This project was made to learn how to work as a team using the SCRUM methodology for a university class.
+This project's purpose was to learn how to work as a team using SCRUM methods.
 
-For this purpose, we chose to create a game (Medieval Rush).
 
 The game engine we used is Unity. We chose this engine because it is free, very popular so it is easy to find documentation and tutorials and because it uses C# as its programming language which we all have studied before.
 
