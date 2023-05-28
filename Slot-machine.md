@@ -10,6 +10,11 @@ Using +5 and -5 buttons next to volume user can manage loudness of music.
 
 In the bottom right side we have -5 +5 buttons that are assigned to manage user's bet size. Left to it it has music on/off button.
 
+![image](https://github.com/MantasBac/Slot-machine/assets/127626328/43e12fe5-0d32-446c-9685-e14b7f317424)
+![image](https://github.com/MantasBac/Slot-machine/assets/127626328/f031efe3-170c-417c-8d16-e5fc0ab9e7de)
+
+
+
 ## Deposit/Withdraw buttons
 
 Going to right slot machine has two buttons, one for deposit, next one for withdrawal.
