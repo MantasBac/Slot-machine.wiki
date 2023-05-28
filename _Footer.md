@@ -1,5 +1,0 @@
-
-***
-                                                                          MONTE KARLAS
-
-***
