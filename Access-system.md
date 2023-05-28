@@ -2,7 +2,7 @@ This page will describe login/sign up system of a slot machine.
 
 ***
 
-### Sign up window
+## Sign up window
 First accessing slot machine user will be met by this window, it is sign up or log in window.
 
 ![image](https://github.com/MantasBac/Slot-machine/assets/127626328/cf6f51d9-e5e7-466c-b208-672b41271f53)
