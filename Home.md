@@ -14,4 +14,4 @@ Team members of Monte Karlas:
 This project's purpose was to learn how to work as a team using SCRUM methods.
 
 
-Our testing process: [Link to Google sheet](https://docs.google.com/spreadsheets/d/10WjZpwGM4N-2DcBkrgnBNMR1xOfp190VRXRpraGz6uo/edit?usp=sharing)
+Our testing process: [Link to Google sheet](https://docs.google.com/spreadsheets/d/1mUy7QS_sUeFarVCSiEcA7wXhxCpCDd4as3NcM78LEjY/edit?usp=sharing)
